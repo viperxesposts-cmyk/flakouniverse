@@ -1,0 +1,6 @@
+{
+  "name": "FLAKO UNIVERS",
+  "description": "Luxury gaming & esports accessories store for Bangladesh. Tournament-grade headsets, DAC earphones, Peltier phone coolers, and pro controllers in BDT.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
